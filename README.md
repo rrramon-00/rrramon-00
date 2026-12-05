@@ -6,7 +6,7 @@ $${\color{cyan}Blue\ Blueberry}$$
 
 ### Daily Tech Quote
 <!-- QUOTE_START -->
-*"Do not overeat; that invites disease."* — Umar ibn Al-Khattāb (R.A)
+*"You see, God helps only people who work hard. That principle is very clear."* — Abdul Kalam
 <!-- QUOTE_END -->
 <img width="992" height="662" alt="image" src="https://github.com/user-attachments/assets/1f780ced-2562-4109-80c9-9d4267d1748f" />
 𝕔𝕠𝕞𝕡𝕦𝕥𝕖𝕣
